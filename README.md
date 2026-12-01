@@ -7,7 +7,7 @@
 
 但是这么多年过去了，很显然，[FreeBASIC](https://freebasic.net/)这个扶不起的阿斗又让Paul和José伤心了，所以他们联手开发了[tiko](https://tiko-lang.net/)语言
 
-所以说，恰恰是懂BASIC语法、有弄弄标准BASIC情怀的Paul、José，跳出[FreeBASIC](https://freebasic.net/)这个陈旧的烂枷锁，不仅自己重获新生，也让BASIC家族迎来新的血液
+所以说，恰恰是懂BASIC语法、有浓浓标准BASIC情怀的Paul、José，砸碎了[FreeBASIC](https://freebasic.net/)这个陈旧的烂枷锁。之后，不仅他们自己重获新生，也让BASIC家族迎来新的血液
 
 Paul已退休了，但是他没有依然没有退出商业软件开发。使用[tiko](https://tiko-lang.net/)编写了一些商业软件。所以保证了语言有项目去验证、反馈。为啥不用freebasic，这语言只剩怀旧的作用了。本段的详情可以看[这里](https://www.planetsquires.com/protect/forum/index.php?topic=4892.0)
 
