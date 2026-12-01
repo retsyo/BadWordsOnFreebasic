@@ -3,13 +3,13 @@
 这个md以下的1~9，最初是2023年12月10日写的。2026年11月19日Paul Squires在FreeBASIC论坛[发帖](https://www.freebasic.net/forum/viewtopic.php?t=33797)，介绍[tiko](https://tiko-lang.net/)语言——这是一种高级BASIC语言。尽管[tiko](https://tiko-lang.net/)可以兼容多数[FreeBASIC](https://freebasic.net/)语法，但是它的新语法/特性直指[FreeBASIC](https://freebasic.net/)的痛点/落后之处；不思进取的[FreeBASIC](https://freebasic.net/)现在可以完全被扫到历史博物馆中供起来了。
 
 - [tiko](https://tiko-lang.net/)的一个人类作者是Paul Squires。他是谁？曾经有名的[PowerBASIC](https://everything.explained.today/PowerBASIC/)用户啊，开发了FireFly Visual Designer、JellyFish Editor。[PowerBASIC](https://everything.explained.today/PowerBASIC/)卖了、冻颜了，Paul转投[FreeBASIC](https://freebasic.net/)，开发了WinFBE、tiko ide。
-- [tiko](https://tiko-lang.net/)的另个人类作者是José Roca。他又是谁？曾经有名的[PowerBASIC](https://everything.explained.today/PowerBASIC/)用户啊，开发了CSED Editor，提供了Windows API 头文件包等。[PowerBASIC](https://everything.explained.today/PowerBASIC/)卖了、冻颜了，José转投[FreeBASIC](https://freebasic.net/)，开发了WinFBX、AfxNova。
+- [tiko](https://tiko-lang.net/)的另一个人类作者是José Roca。他又是谁？曾经有名的[PowerBASIC](https://everything.explained.today/PowerBASIC/)用户啊，开发了CSED Editor，提供了Windows API 头文件包等。[PowerBASIC](https://everything.explained.today/PowerBASIC/)卖了、冻颜了，José转投[FreeBASIC](https://freebasic.net/)，开发了WinFBX、AfxNova。
 
 但是这么多年过去了，很显然，[FreeBASIC](https://freebasic.net/)这个扶不起的阿斗又让Paul和José伤心了，所以他们联手开发了[tiko](https://tiko-lang.net/)语言
 
 所以说，恰恰是懂BASIC语法、有浓浓标准BASIC情怀的Paul、José，砸碎了[FreeBASIC](https://freebasic.net/)这个陈旧的烂枷锁。之后，不仅他们自己重获新生，也让BASIC家族迎来新的血液
 
-Paul已退休了，但是他没有依然没有退出商业软件开发。使用[tiko](https://tiko-lang.net/)编写了一些商业软件。所以保证了语言有项目去验证、反馈。为啥不用freebasic，这语言只剩怀旧的作用了。本段的详情可以看[这里](https://www.planetsquires.com/protect/forum/index.php?topic=4892.0)
+Paul已退休了，但是他依然没有退出商业软件开发。使用[tiko](https://tiko-lang.net/)编写了一些商业软件。所以保证了[tiko](https://tiko-lang.net/)语言有项目去验证、反馈。为啥不用freebasic，这语言只剩怀旧的作用了。本段的详情可以看[这里](https://www.planetsquires.com/protect/forum/index.php?topic=4892.0)
 
 ## 但是现在已经是AI时代了
 [tiko](https://tiko-lang.net/)除了2位真人作者，Claude也参与了开发。
